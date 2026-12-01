@@ -1,4 +1,5 @@
 Airliners
+AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
@@ -29,18 +30,20 @@ Shelf
 SlideShare
 Splice
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
 Wikipedia
-Wordnik
 YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
 phpRU
 social.tchncs.de
