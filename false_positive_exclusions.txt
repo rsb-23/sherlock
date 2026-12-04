@@ -10,12 +10,12 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerNews
 Hashnode
 Hubski
 Instapaper
 LinkedIn
 Linktree
+LushStories
 ObservableHQ
 Odysee
 PCGamer
@@ -43,4 +43,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
