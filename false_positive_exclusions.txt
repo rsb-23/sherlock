@@ -3,14 +3,15 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
 Codecademy
 Codolio
 Cracked Forum
+DMOJ
 DeviantArt
 Discord.bio
-Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -19,9 +20,7 @@ Instapaper
 Kongregate
 LinkedIn
 Linktree
-LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -34,10 +33,10 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
