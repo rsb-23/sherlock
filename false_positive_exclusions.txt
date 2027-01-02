@@ -1,13 +1,12 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
+Blogger
+Carbonmade
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 Cracked Forum
 DMOJ
@@ -49,6 +48,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
-xHamster
